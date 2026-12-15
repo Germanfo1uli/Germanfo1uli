@@ -97,17 +97,25 @@ def relay_art(dark=False):
         ("#201b32", "#c5a9fa", "#291d42", "#e7d7ff", "#715c92") if dark else
         ("#ece4f9", "#c2a8f4", "#262137", "#fbf7ff", "#a58ec7")
     )
+    fold = "M485 0H621L486 192H350Z"
+    route = "M231 115H432M510 73h71l31 31h29m-20-15 20 15-20 15"
+    route_on_fold = (
+        f'<path d="{route}" clip-path="url(#fold)" fill="none" stroke="{ink}" stroke-width="3"/>'
+        if dark else ""
+    )
     return svg(920, 192, f"""
 <defs>
+  <clipPath id="fold"><path d="{fold}"/></clipPath>
   <pattern id="stamp" width="6" height="6" patternUnits="userSpaceOnUse">
     <circle cx="2" cy="2" r=".84" fill="{line}"/>
   </pattern>
 </defs>
 <path fill="{base}" d="M0 0h920v192H0z"/>
 <path fill="url(#stamp)" d="M0 133H276L235 192H0ZM807 0H920V60H764Z"/>
-<path fill="{pale}" d="M485 0H621L486 192H350Z"/>
+<path fill="{pale}" d="{fold}"/>
 <path fill="{line}" d="M638 0H646L511 192H503Z"/>
-<path d="M231 115H432M510 73h71l31 31h29m-20-15 20 15-20 15" fill="none" stroke="{pale if dark else ink}" stroke-width="3"/>
+<path d="{route}" fill="none" stroke="{pale if dark else ink}" stroke-width="3"/>
+{route_on_fold}
 <path fill="{pale}" d="M95 60h142v100H95zM652 41h168v113H652z"/>
 <path fill="{ink}" d="M83 47h142v100H83zM640 29h168v113H640z"/>
 <path fill="{sheet}" d="M87 65h134v78H87zM644 49h160v89H644z"/>

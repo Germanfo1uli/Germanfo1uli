@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="192" viewBox="0 0 920 192">
 <title>Публикация проекта через Relay</title>
 <defs>
+  <clipPath id="fold"><path d="M485 0H621L486 192H350Z"/></clipPath>
   <pattern id="stamp" width="6" height="6" patternUnits="userSpaceOnUse">
     <circle cx="2" cy="2" r=".84" fill="#715c92"/>
   </pattern>
@@ -10,6 +11,7 @@
 <path fill="#c5a9fa" d="M485 0H621L486 192H350Z"/>
 <path fill="#715c92" d="M638 0H646L511 192H503Z"/>
 <path d="M231 115H432M510 73h71l31 31h29m-20-15 20 15-20 15" fill="none" stroke="#c5a9fa" stroke-width="3"/>
+<path d="M231 115H432M510 73h71l31 31h29m-20-15 20 15-20 15" clip-path="url(#fold)" fill="none" stroke="#291d42" stroke-width="3"/>
 <path fill="#c5a9fa" d="M95 60h142v100H95zM652 41h168v113H652z"/>
 <path fill="#291d42" d="M83 47h142v100H83zM640 29h168v113H640z"/>
 <path fill="#e7d7ff" d="M87 65h134v78H87zM644 49h160v89H644z"/>
