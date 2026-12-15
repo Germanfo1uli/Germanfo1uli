@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="352" viewBox="0 0 920 352">
+<title>А что, если?</title>
+<defs>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.02" fill="#aabcff"/>
+  </pattern>
+  <clipPath id="registration"><path d="M673 0H920V352H546Z"/></clipPath>
+</defs>
+
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .register { animation: settle 3.6s cubic-bezier(.36,.03,.35,1) both }
+}
+@keyframes settle {
+  0%, 100% { transform: translateX(0) }
+  46% { transform: translateX(13px) }
+}
+</style>
+<path fill="#243ff0" d="M0 0h920v352H0z"/>
+<path fill="#10152d" d="M686 0H920V352H568Z"/>
+<path fill="#405cf4" d="M670 0H715L589 352H543Z"/>
+<path fill="#536ff8" d="M659 0H667L540 352H532Z"/>
+<path fill="#152b9c" d="M0 302H359L341 352H0Z"/>
+<path fill="#10152d" d="M0 315H245L232 352H0Z"/>
+<path fill="#aabcff" d="M0 315H68L62 327H0Z"/>
+<path fill="#aabcff" d="M0 323H238V324H0Z" opacity=".54"/>
+<path fill="#19265e" d="M819 0H920V131H772Z"/>
+<path fill="url(#dots)" opacity=".67" d="M856 0H920V112H816Z"/>
+<path fill="#1d3290" d="M754 280H920V352H729Z"/>
+<path fill="#3956e9" d="M847 292H920V352H825Z"/>
+<path fill="url(#dots)" opacity=".64" d="M874 294H920V352H853Z"/>
+<path fill="#aabcff" d="M747 319H920V320H747Z" opacity=".53"/>
+<g clip-path="url(#registration)" fill="none" stroke="#6980ff" stroke-width="1">
+  <path class="register" d="M621 305 731 0M630 328 747 0M637 351 763 0M790 352 902 45M807 352 920 44"/>
+</g>
+<path fill="#aabcff" d="M628 114 650 77C679 28 740 19 785 30c54 14 71 48 59 82-8 22-27 36-59 52-28 14-50 24-60 45l-4 9h-57l6-18c13-34 34-48 75-70 23-12 38-23 42-36 4-12-5-25-28-28-28-5-54 9-67 32l-9 16z" transform="translate(14 10)"/>
+<path fill="#f5f2e7" d="M628 114 650 77C679 28 740 19 785 30c54 14 71 48 59 82-8 22-27 36-59 52-28 14-50 24-60 45l-4 9h-57l6-18c13-34 34-48 75-70 23-12 38-23 42-36 4-12-5-25-28-28-28-5-54 9-67 32l-9 16z"/>
+<path fill="#aabcff" d="M666 252h61l-19 50h-61z"/>
+<path fill="#f5f2e7" d="M660 244h60l-19 50h-60z"/>
+<path fill="#10152d" d="M639 182h141l-3 5H637z"/>
+<g fill="#f5f2e7" fill-rule="evenodd" transform="translate(54 51) scale(1.18)">
+<path transform="translate(0)" d="M0 72 26 0H43L70 72H51L46 58H23L18 72ZM28 44H41L34.5 24Z"/>
+<path transform="translate(99)" d="M3 0H21V25Q21 34 31 34H45V0H63V72H45V50H29Q3 50 3 26Z"/>
+<path transform="translate(168)" d="M0 0H63V16H40V72H22V16H0Z"/>
+<path transform="translate(234)" d="M36-1C57-1 71 14 71 36S57 73 36 73 1 58 1 36 15-1 36-1ZM36 15C25 15 20 24 20 36S25 57 36 57 52 48 52 36 46 15 36 15Z"/>
+<path transform="translate(309)" d="M3 56H21L15 79 4 84 8 72H3Z"/>
+</g>
+<g fill="#f5f2e7" fill-rule="evenodd" transform="translate(113 170) scale(1.39)">
+<path transform="translate(0)" d="M3 0H56V15H21V28H51V43H21V57H57V72H3Z"/>
+<path transform="translate(61)" d="M64 15 51 26C46 18 42 15 35 15 25 15 19 24 19 36 19 49 25 57 35 57 43 57 48 53 52 46L66 56C60 66 50 73 35 73 14 73 1 58 1 36S15-1 35-1C48-1 58 4 64 15Z"/>
+<path transform="translate(131)" d="M12 0H68V72H50V16H29L25 53C23 67 15 73 2 73V57C6 56 8 52 9 44Z"/>
+<path transform="translate(205)" d="M3 0H21V44L50 0H67V72H49V28L20 72H3Z"/>
+</g>
+</svg>
