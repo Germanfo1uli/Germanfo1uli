@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="214" viewBox="0 0 920 214">
+  <title>ECHO для M5Stack StickS3</title>
+  <defs>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" fill="none" stroke="#304039"/></pattern>
+    <linearGradient id="case" x2="0" y2="1"><stop stop-color="#ff9952"/><stop offset=".18" stop-color="#ff712b"/><stop offset="1" stop-color="#f94d12"/></linearGradient>
+  </defs>
+  <path fill="#172220" d="M0 0h920v214H0z"/>
+  <path fill="#294538" d="M494 0h426v214H384z"/>
+  <path stroke="#487758" d="M514 0 404 214M537 0 427 214"/>
+  <path fill="#baff57" d="M0 210h165l-2 4H0zM840 0h80v4h-82z"/>
+  <g transform="translate(48 39)" fill="#f4f8ef" fill-rule="evenodd">
+    <path d="M0 0h58v16H19v16h35v16H19v17h40v16H0z"/>
+    <path d="M142 26l-18 4q-4-15-18-15c-13 0-20 10-20 25s7 26 20 26q14 0 18-16l18 5q-7 28-36 28c-25 0-40-17-40-43S82-2 106-2q29 0 36 28z"/>
+    <path d="M151 0h19v31h31V0h19v81h-19V48h-31v33h-19z"/>
+    <path d="M271-2a40 42.5 0 1 1 0 85 40 42.5 0 1 1 0-85zm0 17a21 25.5 0 1 0 0 51 21 25.5 0 1 0 0-51z"/>
+  </g>
+  <g font-family="monospace" font-size="20" font-weight="bold" fill="#f4f8ef">
+    <text x="50" y="175">Wi-Fi CSI</text><text x="228" y="175">StickS3</text>
+    <path d="M170 168h41m-8-7 8 7-8 7" stroke="#baff57" stroke-width="2" fill="none"/>
+  </g>
+  <g transform="translate(504 52) rotate(-8 188 76)">
+    <rect x="3" y="18" width="377" height="159" rx="29" fill="#09130e" opacity=".22"/>
+    <rect x="64" y="-5" width="55" height="12" rx="5" fill="#282d29"/>
+    <rect y="9" width="376" height="159" rx="28" fill="#ac3011"/>
+    <rect width="376" height="159" rx="28" fill="url(#case)" stroke="#ff9a54" stroke-width="2"/>
+    <rect x="9" y="9" width="358" height="141" rx="21" fill="#17191a"/>
+    <rect x="17" y="17" width="224" height="125" rx="5" fill="#090e0c"/>
+    <rect x="17" y="17" width="224" height="125" fill="url(#grid)"/>
+    <g fill="#baff57" font-family="monospace" font-size="14" font-weight="bold">
+      <text x="29" y="40">ECHO</text><text x="205" y="40">AP</text>
+      <path d="M29 49h198" stroke="#baff57"/>
+      <text x="28" y="108" font-family="sans-serif" font-size="43" letter-spacing="-2">READY</text>
+      <path d="M191 77q16-14 32 0m-26 7q10-9 20 0m-14 7q4-4 8 0" fill="none" stroke="#baff57" stroke-width="3"/>
+      <circle cx="207" cy="97" r="2"/>
+    </g>
+    <rect x="267" y="42" width="75" height="75" rx="21" fill="#090b0b" stroke="#494a46" stroke-width="2"/>
+    <rect x="273" y="47" width="63" height="63" rx="16" fill="#242626"/>
+    <path fill="none" stroke="#fc702e" stroke-width="5" d="M289 91V68l15 15 15-15v23"/>
+  </g>
+</svg>
