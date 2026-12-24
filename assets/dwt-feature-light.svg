@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="214" viewBox="0 0 920 214">
+  <title>Don't Waste Time — мод для Don't Starve Together</title>
+  <defs>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fc9634"/><stop offset=".32" stop-color="#ffe89c"/><stop offset=".58" stop-color="#d47920"/><stop offset=".82" stop-color="#ffc552"/><stop offset="1" stop-color="#9a4812"/></linearGradient>
+  </defs>
+  <path fill="#fff4dc" d="M0 0h920v214H0z"/>
+  <path fill="#ffda99" d="M494 0h426v214H384z"/>
+  <path stroke="#dfa458" d="M514 0 404 214M537 0 427 214"/>
+  <path fill="#974208" d="M0 210h165l-2 4H0zM840 0h80v4h-82z"/>
+  <g fill="#352119" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="62" letter-spacing="-2">
+    <text x="45" y="71">Don't Waste</text><text x="45" y="132">Time</text>
+  </g>
+  <g fill="#352119" font-family="Menlo, monospace" font-size="19" font-weight="bold">
+    <text x="50" y="177">DST</text><text x="185" y="177">Item Speedrun</text>
+  </g>
+  <path stroke="#974208" fill="none" stroke-width="2" d="M104 170h61m-8-7 8 7-8 7"/>
+  <g transform="translate(706 177) rotate(-17)">
+    <circle cx="7" cy="10" r="141" opacity=".22"/>
+    <g fill="url(#gold)" stroke="#321d12" stroke-width="4">
+      <rect x="-13" y="-159" width="26" height="30" rx="4"/>
+      <rect x="-27" y="-174" width="54" height="20" rx="6"/>
+      <rect transform="rotate(42)" x="-17" y="-155" width="34" height="24" rx="5"/>
+      <circle r="141"/><circle r="122" fill="#211e1a"/>
+    </g>
+    <circle r="116" fill="none" stroke="#bc8643"/>
+    <g stroke="#ffdc95"><path transform="rotate(0)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(6)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(12)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(18)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(24)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(30)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(36)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(42)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(48)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(54)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(60)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(66)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(72)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(78)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(84)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(90)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(96)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(102)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(108)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(114)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(120)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(126)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(132)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(138)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(144)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(150)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(156)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(162)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(168)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(174)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(180)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(186)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(192)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(198)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(204)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(210)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(216)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(222)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(228)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(234)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(240)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(246)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(252)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(258)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(264)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(270)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(276)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(282)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(288)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(294)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(300)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(306)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(312)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(318)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(324)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(330)" stroke-width="4" d="M0 -110v13"/><path transform="rotate(336)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(342)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(348)" stroke-width="1.5" d="M0 -110v6"/><path transform="rotate(354)" stroke-width="1.5" d="M0 -110v6"/></g>
+    <g fill="#fff1cd" font-family="Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle">
+      <text y="-72">60</text><text x="-82" y="8">45</text><text x="82" y="8">15</text>
+    </g>
+    <path d="M-5 0 0-99 5 0 3 28H-3Z" transform="rotate(63)" fill="#ff973d"/>
+    <circle r="10" fill="url(#gold)"/><circle r="4" fill="#362316"/>
+  </g>
+</svg>
